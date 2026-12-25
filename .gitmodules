@@ -1,0 +1,12 @@
+[submodule "skills/case-annotate"]
+	path = skills/case-annotate
+	url = https://github.com/yaswanthkumarp21/case-annotate.git
+[submodule "skills/company-brief"]
+	path = skills/company-brief
+	url = https://github.com/yaswanthkumarp21/company-brief.git
+[submodule "skills/resume-tailor"]
+	path = skills/resume-tailor
+	url = https://github.com/yaswanthkumarp21/resume-tailor.git
+[submodule "skills/mba-ai-exam-blueprint"]
+	path = skills/mba-ai-exam-blueprint
+	url = https://github.com/yaswanthkumarp21/mba-ai-exam-blueprint.git

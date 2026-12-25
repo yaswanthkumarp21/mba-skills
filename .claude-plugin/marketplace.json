@@ -1,8 +1,41 @@
 {
   "name": "mba-skills",
-  "owner": { "name": "yaswanthkumarp21" },
-  "description": "Claude skills for MBA students",
+  "owner": {
+    "name": "yaswanthkumarp21"
+  },
+  "description": "Standalone Claude skills for MBA students; install any one on its own",
   "plugins": [
-    { "name": "mba-skills", "source": "./", "description": "Case prep, company briefs, CV tailoring and exam practice" }
+    {
+      "name": "case-annotate",
+      "source": {
+        "source": "github",
+        "repo": "yaswanthkumarp21/case-annotate"
+      },
+      "description": "Claude skill that annotates and solves MBA case study PDFs"
+    },
+    {
+      "name": "company-brief",
+      "source": {
+        "source": "github",
+        "repo": "yaswanthkumarp21/company-brief"
+      },
+      "description": "Claude skill that makes a one-page company brief for MBA interviews"
+    },
+    {
+      "name": "resume-tailor",
+      "source": {
+        "source": "github",
+        "repo": "yaswanthkumarp21/resume-tailor"
+      },
+      "description": "Claude skill that tailors an MBA CV to a job description without inventing facts"
+    },
+    {
+      "name": "mba-ai-exam-blueprint",
+      "source": {
+        "source": "github",
+        "repo": "yaswanthkumarp21/mba-ai-exam-blueprint"
+      },
+      "description": "Claude skill that builds MBA practice exam papers and an answer key from course material"
+    }
   ]
 }
