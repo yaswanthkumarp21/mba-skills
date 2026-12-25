@@ -1,0 +1,8 @@
+{
+  "name": "mba-skills",
+  "version": "1.0.0",
+  "description": "Case prep, company briefs, CV tailoring and exam practice for MBA students",
+  "author": { "name": "yaswanthkumarp21" },
+  "license": "MIT",
+  "repository": "https://github.com/yaswanthkumarp21/mba-skills"
+}

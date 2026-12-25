@@ -1,0 +1,8 @@
+{
+  "name": "mba-skills",
+  "owner": { "name": "yaswanthkumarp21" },
+  "description": "Claude skills for MBA students",
+  "plugins": [
+    { "name": "mba-skills", "source": "./", "description": "Case prep, company briefs, CV tailoring and exam practice" }
+  ]
+}
